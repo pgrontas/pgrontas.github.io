@@ -82,6 +82,7 @@ author_profile: true
    *Expanded version:* [Cryptology ePrint Archive Report 2017/682](https://eprint.iacr.org/2017/682)
 
 ### Preprints - Working papers :bookmark_tabs:
+
 - **Grontas, P.**, Pagourtzis, A., Spyrakou, M. (2025).  
 *Voting with coercion resistance and everlasting privacy using linkable ring signatures.*  
 [https://eprint.iacr.org/2025/002](https://eprint.iacr.org/2025/002)

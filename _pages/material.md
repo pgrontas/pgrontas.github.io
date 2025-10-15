@@ -7,7 +7,7 @@ author_profile: true
 
 Below you can find material from the courses I co-taught in the NTUA, ALMA [undergraduate](https://courses.corelab.ntua.gr/crypto/) and [postgraduate](https://courses.corelab.ntua.gr/atc/) course.
 
-Most of the slides are in Greek. Some of them have been based on previous lectures by Prof. Aris Pagourtzis and Prof. Stathis Zachos. 
+Most of the slides are in Greek. Some of them have been based on previous lectures by Prof. Aris Pagourtzis and Prof. Stathis Zachos.
 
 ## Cryptography
 
@@ -37,7 +37,7 @@ A fundamental cryptographic primitive that allows authentication, pubic verifiab
 
 #### Blind Signatures
 
-Blind signatures turn digital signatures from single party to interactive protocols, where th signer cannot have access to the message and cannot link signature generation with signature verification. We present formal models, constructions and application. [Slides](/files/teaching/blind.pdf).
+Blind signatures turn digital signatures from single party to interactive protocols, where the signer cannot have access to the message and cannot link signature generation with signature verification. We present formal models, constructions and application. [Slides](/files/teaching/blind.pdf).
 
 #### Ring Signatures
 
