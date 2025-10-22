@@ -17,7 +17,7 @@ Modern cryptography can be summarized as Formal Models + Security Proofs. In thi
 
 ### Factoring and RSA
 
-This lecture outlines the RSA cryptosystems and its mathematical foundations. We also cover the various attacks that have been mounted on this cryptosystem during its history and analyze the lesson learnt from them. We also cover its secure variations and prove their security.  [Slides](/files/teaching/cryptoFormalModels.pdf)
+This lecture outlines the RSA cryptosystems and its mathematical foundations. We also cover the various attacks that have been mounted on this cryptosystem during its history and analyze the lesson learnt from them. We also cover its secure variations and prove their security.  [Slides](/files/teaching/RSA.pdf)
 
 ### Cryptosystems based on the discrete logarithm problem
 
