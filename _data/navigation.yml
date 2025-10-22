@@ -14,8 +14,8 @@ main:
   - title: "Papers"
     url: /papers/
 
-  - title: "Teaching"
-    url: /material/  
+  - title: "Cryptography"
+    url: /cryptomaterial/  
     
   # - title: "Portfolio"
   #   url: /portfolio/

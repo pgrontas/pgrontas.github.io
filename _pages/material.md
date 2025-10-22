@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Cryptography Material"
-permalink: /material/
+permalink: /cryptomaterial/
 author_profile: true
 ---
 
