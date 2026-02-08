@@ -19,7 +19,7 @@ Some words about me.
 
 ## Research & Academic Roles 🔬
 
-- **Postdoctoral Researcher**, Archimedes, Athena RC & NTUA (2024–present)  
+- **Postdoctoral Researcher**, Archimedes, Athena RC (2024–present)  
   *Focus: Cryptographic primitives for private and verifiable data aggregation and applications 
 - **Postdoctoral Researcher**, NTUA (2021–present)  
   *Focus: Cryptographic protocols, privacy in e-voting & cryptocurrencies*
