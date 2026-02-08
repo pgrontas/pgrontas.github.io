@@ -5,7 +5,7 @@ permalink: /cryptomaterial/
 author_profile: true
 ---
 
-Below you can find material from the courses I co-taught in the NTUA, ALMA [undergraduate](https://courses.corelab.ntua.gr/crypto/) and [postgraduate](https://courses.corelab.ntua.gr/atc/) course.
+Below you can find material from the courses I have co-taught in the NTUA [undergraduate](https://courses.corelab.ntua.gr/crypto/) and ALMA [postgraduate](https://courses.corelab.ntua.gr/atc/) course.
 
 Most of the slides are in Greek. Some of them have been based on previous lectures by Prof. Aris Pagourtzis and Prof. Stathis Zachos.
 
@@ -13,7 +13,7 @@ Most of the slides are in Greek. Some of them have been based on previous lectur
 
 ### Formal Models and Diffie-Hellman Key Exchange
 
-Modern cryptography can be summarized as Formal Models + Security Proofs. In this lecture, we summarize the evolution of the security models for various cryptographic tasks and use the Diffie - Hellman key exchange protocol in order to demonstrate a first security proof. [Slides](/files/teaching/cryptoFormalModels.pdf)
+Modern cryptography can be summarized as Formal Models + Security Proofs. In this lecture, we summarize the evolution of the security models for various cryptographic tasks and use the Diffie - Hellman key exchange protocol in order to demonstrate our first security proof. [Slides](/files/teaching/cryptoFormalModels.pdf)
 
 ### Factoring and RSA
 
@@ -21,7 +21,7 @@ This lecture outlines the RSA cryptosystems and its mathematical foundations. We
 
 ### Cryptosystems based on the discrete logarithm problem
 
-We outline the discrete logarithm problem (DLP) and its variations. We present algorithms to solve it and their effect on key sizes. We also define the DLP problem on elliptic curves. Then we present cryptographic constructions that reduce to DLP variations such as the ElGamal cryptosystem, and analyze their security. We conclude with a discussion on commitment schemes and secret sharing. [Slides](/files/teaching/DLP.pdf)
+We outline the discrete logarithm problem (DLP) its variations and instantiations in various groups. We present algorithms to solve it and their effect on key sizes.  Then we present cryptographic constructions that reduce to DLP variations such as the ElGamal cryptosystem, and analyze their security. We conclude with a discussion on commitment schemes and secret sharing. [Slides](/files/teaching/DLP.pdf)
 
 ### Zero-Knowledge Proofs
 
