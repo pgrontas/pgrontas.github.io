@@ -19,12 +19,10 @@ Some words about me.
 
 ## Research & Academic Roles 🔬
 
-- **Postdoctoral Researcher**, Archimedes, Athena RC (2024–present)  
-  *Focus: Cryptographic primitives for private and verifiable data aggregation and applications 
-- **Postdoctoral Researcher**, NTUA (2021–present)  
-  *Focus: Cryptographic protocols, privacy in e-voting & cryptocurrencies*
+- **Postdoctoral Researcher**, NTUA (2021–present) and Archimedes, Athena RC (2024–present)  
+  *Focus: Cryptographic primitives for private and verifiable data aggregation and applications. Privacy in e-voting & cryptocurrencies. 
 - **Adjunct Lecturer**, [NTUA](https://courses.corelab.ntua.gr/crypto/) & [ALMA postgraduate program](http://alma.di.uoa.gr/node/365) (2021–present)  
-  *Courses: Cryptography, Algorithms, Complexity Theory, Programming Techniques*
+  Co-taught the following courses: *Cryptography, Algorithms, Complexity, Programming Techniques*
 - **Thesis (co)Supervisor**, multiple graduate projects on Schnorr signatures, ring signatures, and voting protocols (2021–present)  
 - **Teaching Assistant**, NTUA (2013–2020)  
   *Lectures and exercises on public-key cryptography, zero-knowledge proofs, and coercion-resistant voting*

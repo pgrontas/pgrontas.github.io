@@ -84,8 +84,10 @@ author_profile: true
 ### Preprints - Working papers :bookmark_tabs:
 
 - **Grontas, P.**, Pagourtzis, A., Spyrakou, M. (2025).  
-*Voting with coercion resistance and everlasting privacy using linkable ring signatures.*  
-[https://eprint.iacr.org/2025/002](https://eprint.iacr.org/2025/002)
+*Voting with coercion resistance and everlasting privacy using linkable ring signatures.* (under submission)
+[Preprint](https://eprint.iacr.org/2025/002).
+- Behrouz P., Pagourtzis A., Grontas, P. (2026). *Designated Verifier Linkable Ring Signatures: Logarithmic Size and Verification Time* (under submission) 
+<!-- - Balla D., Chaidos P., Grontas, P. (2026). *Ring signatures with collective preprocessing.* (temporary title) -->
 
 ### Books  :closed_book:
 
