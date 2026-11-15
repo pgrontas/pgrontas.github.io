@@ -87,7 +87,7 @@ author_profile: true
 *Voting with coercion resistance and everlasting privacy using linkable ring signatures.* (under submission)
 [Preprint](https://eprint.iacr.org/2025/002).
 - Behrouz P., Pagourtzis A., Grontas, P. (2026). *Designated Verifier Linkable Ring Signatures: Logarithmic Size and Verification Time* (under submission) 
-<!-- - Balla D., Chaidos P., Grontas, P. (2026). *Ring signatures with collective preprocessing.* (temporary title) -->
+- Balla D., Chaidos P., Grontas, P. (2026). *Ring signatures with collective preprocessing.* (temporary title)
 
 ### Books  :closed_book:
 
@@ -98,6 +98,12 @@ ISBN: 978-960-603-276-9.
 [https://repository.kallipos.gr/handle/11419/5439](https://repository.kallipos.gr/handle/11419/5439)
 
 ## Education :school: (in greek)
+
+1. **Γροντάς, Π.** (2026).  
+*Bottom-up Αντικειμενοστρεφής Προγραμματισμός*  
+18ο Συνέδριο για την Πληροφορική στην Εκπαίδευση, (σσ. 197–207), ΕΠΥ 2026.  
+ISBN: 978-960-578-148-4.  
+[pdf](/files/papers/17.CIE26_pgrontas_OOP_paper.pdf)
 
 1. **Γροντάς, Π.** (2019).  
 *Η εύρεση μέγιστου στοιχείου ως ολοκληρωμένο παράδειγμα εφαρμογής υπολογιστικής σκέψης.*  
