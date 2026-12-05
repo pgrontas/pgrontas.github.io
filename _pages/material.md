@@ -15,6 +15,11 @@ Most of the slides are in Greek. Some of them have been based on previous lectur
 
 Modern cryptography can be summarized as Formal Models + Security Proofs. In this lecture, we summarize the evolution of the security models for various cryptographic tasks and use the Diffie - Hellman key exchange protocol in order to demonstrate our first security proof. [Slides](/files/teaching/cryptoFormalModels.pdf)
 
+### Block Ciphers
+
+An introduction to block ciphers covering the basics of DES and AES, including meet-in-the middle attacks. We also cover block cipher modes of operation, and padding oracle attacks.
+[Slides](/files/teaching/BlockCiphers.pdf)
+
 ### Factoring and RSA
 
 This lecture outlines the RSA cryptosystems and its mathematical foundations. We also cover the various attacks that have been mounted on this cryptosystem during its history and analyze the lesson learnt from them. We also cover its secure variations and prove their security.  [Slides](/files/teaching/RSA.pdf)
