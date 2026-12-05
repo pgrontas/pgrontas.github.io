@@ -30,7 +30,7 @@ We outline the discrete logarithm problem (DLP) its variations and instantiation
 
 ### Zero-Knowledge Proofs
 
-This is the topic that fascinated me so much that I got into cryptography! Can a person be convinced only about the truth of a statement, without learning anything else! Surprisingly, for all statements of interest (call me NP) the answer is a yes! We present the concept of Zero-Knowledge (ZK)proofs from a computational complexity standpoint and then we discuss their applications in cryptography, beginning from the Schorr protocol, the Chaum-Pedersen protocol and Σ-protocols in general. [Slides](/files/teaching/ZK_ppt.pdf)
+This is the topic that fascinated me so much that I got into cryptography! Can a person be convinced only about the truth of a statement, without learning anything else! Surprisingly, for all statements of interest (call me NP) the answer is a yes! We present the concept of Zero-Knowledge (ZK)proofs from a computational complexity standpoint and then we discuss their applications in cryptography, beginning from the Schnorr protocol, the Chaum-Pedersen protocol and Σ-protocols in general. [Slides](/files/teaching/ZK_ppt.pdf)
 
 #### ZK-SNARKS
 
